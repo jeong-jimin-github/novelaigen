@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "girl_in_garden",
+    "prompt": "1girl, white dress, flower garden, sunlight, masterpiece, best quality",
+    "negative_prompt": "worst quality, lowres, bad anatomy",
+    "width": 832,
+    "height": 1216
+  },
+  {
+    "filename": "knight_warrior",
+    "prompt": "1boy, knight armor, sword, dramatic lighting, masterpiece, best quality",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "filename": "fantasy_landscape",
+    "prompt": "no humans, landscape, magical forest, glowing mushrooms, night sky, stars, masterpiece, best quality",
+    "width": 1216,
+    "height": 832,
+    "steps": 28,
+    "scale": 7.0
+  }
+]
