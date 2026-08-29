@@ -1,23 +1,30 @@
-[
-  {
-    "filename": "girl_in_garden",
-    "prompt": "1girl, white dress, flower garden, sunlight, masterpiece, best quality",
-    "negative_prompt": "worst quality, lowres, bad anatomy",
+{
+  "common_prompt": "masterpiece, best quality, amazing quality, very aesthetic, absurdres, detailed anime illustration",
+  "common_negative_prompt": "worst quality, lowres, bad anatomy, watermark, signature",
+  "defaults": {
+    "model": "nai-diffusion-4-5-full",
+    "steps": 28,
+    "scale": 6.0,
     "width": 832,
     "height": 1216
   },
-  {
-    "filename": "knight_warrior",
-    "prompt": "1boy, knight armor, sword, dramatic lighting, masterpiece, best quality",
-    "width": 1216,
-    "height": 832
-  },
-  {
-    "filename": "fantasy_landscape",
-    "prompt": "no humans, landscape, magical forest, glowing mushrooms, night sky, stars, masterpiece, best quality",
-    "width": 1216,
-    "height": 832,
-    "steps": 28,
-    "scale": 7.0
-  }
-]
+  "images": [
+    {
+      "filename": "girl_in_garden",
+      "prompt": "1girl, white dress, flower garden, sunlight"
+    },
+    {
+      "filename": "knight_warrior",
+      "prompt": "1boy, knight armor, sword, dramatic lighting",
+      "width": 1216,
+      "height": 832
+    },
+    {
+      "filename": "fantasy_landscape",
+      "prompt": "no humans, landscape, magical forest, glowing mushrooms, night sky, stars",
+      "width": 1216,
+      "height": 832,
+      "scale": 7.0
+    }
+  ]
+}
